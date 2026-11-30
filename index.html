@@ -221,7 +221,7 @@ const store = {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 let cfg = store.get('gal_cfg', { folder: '', key: '', password: '' });
-if (!cfg.scriptUrl) cfg.scriptUrl = 'https://script.google.com/macros/s/AKfycbw0_ioQm__rfG6VWn4qzHqa5a6oqtAlSSEA5MBb62vWEUlEtKNakHrHiFqlC4-5yYFBcA/exec';
+cfg.scriptUrl = 'https://script.google.com/macros/s/AKfycbyvcTFK8nrwXWLXTrJyNgrVItpRwO_oQ5Zx3F8GwQnmRZmb2lXIP6_HxRWkL-AiGYzE/exec';
 // false = selalu tampilkan folder lewat embed Google Drive (tanpa API key)
 const USE_API = false;
 let theme = store.get('gal_theme', 'light');
